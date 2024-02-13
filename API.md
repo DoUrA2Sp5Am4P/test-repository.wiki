@@ -41,3 +41,4 @@ curl -i -X GET http://localhost:8080/operations
 ("Сложение", "Вычитание", "Умножение", "Деление")
 ## execution_time
 Время выполнения в секундах (по умолчанию для сложения - 1, для вычитания -2, для умножения - 3, для деления - 4)
+![4](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/c99815a3-fafb-4ead-8cd0-43e188321c06)
