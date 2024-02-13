@@ -2,3 +2,15 @@
 Представим, что такие простые опреации, как сложение, вычитание, умножение, деление занимают много времени.
 Поэтому я создал приложение на Go, которое производит вычисление выражений паралельно.
 # Как установить?
+```
+mkdir Distributed_arithmetic_expression_evaluator
+cd Distributed_arithmetic_expression_evaluator
+git pull https://github.com/DoUrA2Sp5Am4P/test-repository.git
+go build
+```
+# Как использовать?
+```
+1. Перейдите на 127.0.0.1:8080
+**Убедитесь, что на 127.0.0.1:8080 ничего не запущено!**
+2. Наслаждайтесь приложением **Документация по использованию каждой страницы на [wiki](https://github.com/DoUrA2Sp5Am4P/test-repository/wiki)**
+```
