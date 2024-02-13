@@ -2,7 +2,7 @@
 ```
 curl -i -X POST http://localhost:8080/expressions?expression=<выражение>
 ```
-![png](https://github.com/DoUrA2Sp5Am4P/test-repository-png/blob/main/1.png?raw=true)
+![1](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/91dbaf76-bedf-4e3b-88ea-7d70de29aae4)
 # Просмотр статусов всех выражений
 ```
 curl -i -X GET http://localhost:8080/expressions
@@ -16,4 +16,19 @@ curl -i -X GET http://localhost:8080/expressions
 Время в формате RFC3339
 ## completed_at
 Время в формате RFC3339
-![png](https://github.com/DoUrA2Sp5Am4P/test-repository-png/blob/main/2.png?raw=true)
+![2](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/38b6e274-65fc-4d78-9ca1-2f31bbde0437)
+# Просмотр статуса выражения по id
+```
+curl -i -X GET http://localhost:8080/expressions/<id выражения>
+```
+Если выражение не найдено возвращает 404
+Поля  возвращаемого JSON
+## id
+## expression
+## status
+Возможные статусы: "Createad","Processing","Compleated"
+## created_at
+Время в формате RFC3339
+## completed_at
+Время в формате RFC3339
+![3](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/991c98e4-90d7-4b6c-9521-de04e2ba8ee9)
