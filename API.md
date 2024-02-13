@@ -32,3 +32,12 @@ curl -i -X GET http://localhost:8080/expressions/<id выражения>
 ## completed_at
 Время в формате RFC3339
 ![3](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/991c98e4-90d7-4b6c-9521-de04e2ba8ee9)
+# Информация о времени выполнения операций
+```
+curl -i -X GET http://localhost:8080/operations
+```
+Поля  возвращаемого JSON
+## name
+("Сложение", "Вычитание", "Умножение", "Деление")
+## execution_time
+Время выполнения в секундах (по умолчанию для сложения - 1, для вычитания -2, для умножения - 3, для деления - 4)
