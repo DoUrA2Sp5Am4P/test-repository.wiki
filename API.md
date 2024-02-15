@@ -63,6 +63,8 @@ _Не рекомендую выполнять данную операцию, т�
 ```
 curl -i -X GET http://localhost:8080/results
 ```
-По умолчанию, если выражение не посчитано, у него Result "Не посчитано".
-Если произошла ошибка при вычислении, то Result "Error, when calculating".
+## id
+## value
+По умолчанию, если выражение не посчитано, у него value "Не посчитано".
+Если произошла ошибка при вычислении, то value "Error, when calculating".
 ![6](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/249c71b5-bc27-4b9c-886a-6ec9eaaa77b6)
