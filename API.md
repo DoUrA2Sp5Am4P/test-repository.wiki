@@ -52,4 +52,17 @@ curl -i -X POST http://localhost:8080/operations/division?time=<время вы�
 При успешном изменении возвращает "Changed OK"
 При ошибке "Invalid operations"
 ![5](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/620b4a51-4034-4e55-99f3-9ae539032755)
-# 
+# Получение задачи для вычисления
+```
+curl -i -X GET http://localhost:8080/tasks
+```
+Данную операцию совершает worker, для получения новой задачи.
+**Внимание: полученная задача удаляется из списка задач.**
+_Не рекомендую выполнять данную операцию, так как какое-нибудь выражение может навсегда остаться в статусе Processing._
+# Получение результатов вычислений
+```
+curl -i -X GET http://localhost:8080/results
+```
+По умолчанию, если выражение не посчитано, у него Result "Не посчитано".
+Если произошла ошибка при вычислении, то Result "Error, when calculating".
+![6](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/249c71b5-bc27-4b9c-886a-6ec9eaaa77b6)
