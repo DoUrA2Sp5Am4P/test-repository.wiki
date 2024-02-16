@@ -68,3 +68,40 @@ curl -i -X GET http://localhost:8080/results
 По умолчанию, если выражение не посчитано, у него value "Не посчитано".
 Если произошла ошибка при вычислении, то value "Error, when calculating".
 ![6](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/249c71b5-bc27-4b9c-886a-6ec9eaaa77b6)
+# Отправка задачи для вычисления
+```
+curl -i -X POST http://localhost:8080/results
+```
+Отправка результата производится воркером, посчитавшим выражение.
+## id
+## value
+По умолчанию, если выражение не посчитано, у него value "Не посчитано".
+Если произошла ошибка при вычислении, то value "Error, when calculating".
+# Получение результата выражения по id
+```
+curl -i -X GET http://localhost:8080/results/<id of expression>
+```
+## id
+## value
+По умолчанию, если выражение не посчитано, у него value "Не посчитано".
+Если произошла ошибка при вычислении, то value "Error, when calculating".
+# Получение результата выражения по id
+![7](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/f522898a-24e3-49b9-9c4c-6eee5b42eeb7)
+# Получение времени в секундах, через которое будет сохраняться состояние в БД
+```
+curl -i -X GET http://localhost:8080/database
+```
+![8](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/99847684-3491-452c-ae71-0429a50e9d74)
+# установка времени в секундах, через которое будет сохраняться состояние в БД
+```
+curl -i -X POST http://localhost:8080/database?time=<time in second>
+```
+![9](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/f5a64b4a-45ee-482b-95d6-d3ddbe9e8c04)
+# Получение информации о статусе воркеров
+```
+curl -i -X GET http://localhost:8080/workers
+```
+## worker_number
+## status
+Статусы: "Free", "Busy".
+![10](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/f5326bde-fe1b-4d10-907c-210aea2c3c6c)
