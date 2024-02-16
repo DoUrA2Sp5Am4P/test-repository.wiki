@@ -1,17 +1,4 @@
-# Распределенный вычислитель арифметических выражений
-Представим, что такие простые опреации, как сложение, вычитание, умножение, деление занимают много времени.
-Поэтому я создал приложение на Go, которое производит вычисление выражений паралельно.
-# Как установить?
-```
-mkdir Distributed_arithmetic_expression_evaluator
-cd Distributed_arithmetic_expression_evaluator
-git pull https://github.com/DoUrA2Sp5Am4P/test-repository.git
-go build
-Запустите Distributed_arithmetic_expression_evaluator
-```
-# Как использовать?
-```
-1. Перейдите на 127.0.0.1:8080
-Убедитесь, что на 127.0.0.1:8080 ничего не запущено!
-2. Наслаждайтесь приложением. Документация по использованию каждой страницы размещена на wiki
-```
+# Оглавление
+1. 
+2. [API](https://github.com/DoUrA2Sp5Am4P/test-repository/wiki/API)
+3. [Описание веб-страниц приложения](https://github.com/DoUrA2Sp5Am4P/test-repository/wiki/%D0%92%D0%B5%D0%B1%E2%80%90%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B)
