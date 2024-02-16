@@ -92,7 +92,7 @@ curl -i -X GET http://localhost:8080/results/<id of expression>
 curl -i -X GET http://localhost:8080/database
 ```
 ![8](https://github.com/DoUrA2Sp5Am4P/test-repository/assets/113227954/99847684-3491-452c-ae71-0429a50e9d74)
-# установка времени в секундах, через которое будет сохраняться состояние в БД
+# Установка времени в секундах, через которое будет сохраняться состояние в БД
 ```
 curl -i -X POST http://localhost:8080/database?time=<time in second>
 ```
